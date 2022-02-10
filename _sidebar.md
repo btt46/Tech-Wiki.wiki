@@ -1,5 +1,3 @@
-# Basic
-
 [Home](https://github.com/btt46/Wiki/wiki)
 
 ## Environment
