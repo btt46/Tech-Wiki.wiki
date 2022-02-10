@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/btt46/Wiki/wiki)
