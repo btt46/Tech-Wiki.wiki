@@ -7,7 +7,7 @@
 
 [conda]()
 
-[Linux basic commands]
+[Linux basic commands]()
 
 ## Experiment
 
