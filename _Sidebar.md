@@ -1,19 +1,19 @@
 [Home](https://github.com/btt46/Wiki/wiki)
 
-## Environments
+## Environment
 [Docker]()
 
 [Singularity]()
 
 [conda]()
 
-## Experiments
+## Experiment
 
 [tmux]()
 
 [shell script]()
 
-## Developments
+## Development
 [github]()
 
 [Manage Node.js versions]()
