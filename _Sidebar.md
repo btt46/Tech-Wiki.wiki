@@ -7,6 +7,8 @@
 
 [conda]()
 
+[Linux basic commands]
+
 ## Experiment
 
 [tmux]()
