@@ -2,8 +2,8 @@
 
 Ở sidebar, tôi để những tài liệu cơ bản và chia thành chúng 2 mục như dưới đây
 
-- Environments: Tài liệu về môi trường code như Linux/Unix cùng isolating environments
+- _**Environments**_: Tài liệu về môi trường code như Linux/Unix cùng isolating environments
 
-- Experiments: Tài liệu về các thư viện, công cụ khi làm research 
+- _**Experiments**_: Tài liệu về các thư viện, công cụ khi làm research 
 
  
