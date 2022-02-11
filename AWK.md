@@ -383,7 +383,7 @@ $ echo -e "Call\nTall\nBall" | awk '/[^CT]all/'
 Ball
 ```
 
-### Alteration
+### Alternation
 
 Logic dưới đây chỉ đơn giản thêm login **or** vào pattern:
 
