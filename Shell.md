@@ -260,7 +260,7 @@ $ bash func.sh
 Như trên, chúng ta thấy các hàm sẽ lấy input từ các arguments được nhập vào hàm. Tuy nhiên một điều cần chú ý là hàm trong shell không có ```return```, để lưu giá trị của hàm tôi đã sửa lại file bằng cách khai báo một biến ```res``` ở bên ngoài hàm rồi lưu kết quả vào ```res``` như dưới đây:
 
 func.sh
-```
+```shell
 res=0
 
 add_num(){
