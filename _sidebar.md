@@ -13,7 +13,7 @@
 
 [tmux](https://github.com/btt46/Tech-Wiki/wiki/tmux)
 
-[shell script]()
+[shell script](https://github.com/btt46/Tech-Wiki/wiki/Shell)
 
 [awk](https://github.com/btt46/Tech-Wiki/wiki/AWK)
 
