@@ -64,8 +64,8 @@ và,
 $ awk "BEGIN { print \"Don't Panic!`\"}"
 ```
 
-Ở ví dụ thứ nhất, trong luật về dấu quote của shell, do chúng ta sử dụng '' để viết câu lệnh nên dấu ' của từ Don't sẽ được thay bằng \47.
+Ở ví dụ thứ nhất, trong luật về dấu quote của shell, do chúng ta sử dụng ```''``` để viết câu lệnh nên dấu ```'``` của từ ```Don't``` sẽ được thay bằng ```\47```.
 
-Với ví dụ thứ hai, chúng ta dùng double quote "" để viết câu lệnh, nên cần thêm backslash \ trước dấu double quote của string → \"...\"
+Với ví dụ thứ hai, chúng ta dùng double quote ```""``` để viết câu lệnh, nên cần thêm backslash ```\``` trước dấu double quote của string → ```\"...\"```
 
 Việc sử dụng dấu single-quote và double-quote trong AWK khá dễ nhầm, nên chú ý khi sử dụng.
