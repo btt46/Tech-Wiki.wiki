@@ -231,4 +231,58 @@ For example, following operators will work to check a relation between 10 and 20
 |-e| Checks if file exists | [ -e $file ] |
 
 
+# Functions
 
+## Simple scripts
+
+Các hàm trong method có thể được viết bằng script như dưới đây:
+
+func.sh
+```shell
+add_num(){
+    x1=$1 # Get the first argument
+    x2=$2 # Get the second argument
+    x3=$3 # Get the third argument
+    echo $(($x1 + $x2 + $x3))
+}
+
+# function argument_1 argument_2 argument_3
+add_num 1 2 3
+```
+
+kết quả: 
+
+```
+$ bash func.sh 
+6
+```
+
+Như trên, chúng ta thấy các hàm sẽ lấy input từ các arguments được nhập vào hàm. Tuy nhiên một điều cần chú ý là hàm trong shell không có ```return```, để lưu giá trị của hàm tôi đã sửa lại file bằng cách khai báo một biến ```res``` ở bên ngoài hàm rồi lưu kết quả vào ```res``` như dưới đây:
+
+func.sh
+```
+res=0
+
+add_num(){
+    x1=$1 # Get the first argument
+    x2=$2 # Get the second argument
+    x3=$3 # Get the third argument
+    res=$(($x1 + $x2 + $x3))
+    echo ${res}
+}
+
+# function argument_1 argument_2 argument_3
+add_num 1 2 3
+
+echo ${res}
+```
+
+kết quả:
+
+```
+$ bash func.sh 
+6
+6
+```
+
+Từ kết quả naỳ, chúng ta hiểu được kết quả tính toán trong ```add_num``` đã được lưu vào  ```res```.
