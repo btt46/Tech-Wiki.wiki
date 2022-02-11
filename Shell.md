@@ -1,0 +1,1 @@
+Việc sử dụng shell scripts giúp chúng ta tiết kiệm rất nhiều thời gian khi không phải viết đi viết lại từng command. Bên cạnh đó nó có thể tổng hợp và chạy các commands chỉ trong 1 lần.
