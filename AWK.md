@@ -223,7 +223,7 @@ Alice's Adventures in Wonderland
 
 ## Built-in Variables
 
-AWK cung cấp một số built-in variables, chúng đóng vài trò quan trọng khi chúng ta viết script.
+AWK cung cấp một số built-in variables, chúng đóng vài trò quan trọng khi chúng ta viết script. Tuy nhiên, ở đây tôi cũng chỉ đề cập đến một số biến tôi thường sử dụng.
 
 ### ARGC
 
@@ -234,7 +234,7 @@ awk 'BEGIN {print "Arguments = ", ARGC}' 1 2 3
 Arguments =  4
 ```
 
-Chúng ta nhập 3 số 1 2 3 nhưng số lượng arguments ở đây lại là 4, do nó tính thêm ```awk```
+Chúng ta nhập 3 số 1 2 3 nhưng số lượng arguments ở đây lại là 4. Sử dụng biến ARGV như dưới đây, chúng ta sẽ biết được những argument nào đã được nhập.
 
 ### ARGV
 
@@ -254,7 +254,41 @@ ARGV[3] = 3
 
 ```
 
+Từ kết quả này, chúng ta biết được vì chương trình đếm awk là 1 argument, nên số lượng arguments nhập vào chương trình sẽ bằng 4.
 
+### CONVFMT
 
+Biến này sẽ lưu format của numbers. Giá trị default là ```%.6g```
+
+```
+$ awk 'BEGIN { print "Conversion Format =", CONVFMT }'
+Conversion Format = %.6g
+```
+
+### FS
+
+FS là biến chỉ định ký tự để chia mỗi record ra thành từng field. Chúng ta có thể sử dụng **-F** trên command line. Ví dụ dưới đây, tôi khai báo giá trị ```FS=","``` để chia từng record ra các fields.
+
+```
+$ cat addresses.csv | awk 'BEGIN {FS=","} {print $2 " - " $4}'
+Doe - Riverside
+McGinnis - Phila
+Repici - Riverside
+Tyler - SomeTown
+Blankman - SomeTown
+ Anne" - "9th
+```
+
+, sử dụng **-F**,
+
+```
+$ cat addresses.csv | awk -F"," '{print $2 " - " $4}'
+Doe - Riverside
+McGinnis - Phila
+Repici - Riverside
+Tyler - SomeTown
+Blankman - SomeTown
+ Anne" - "9th
+```
 
 
