@@ -1,6 +1,6 @@
 Nguồn tham khảo: [AWK User's Guide](https://www.gnu.org/software/gawk/manual/gawk.html#Getting-Started)
 
-Data sử dụng:
+[Data](https://github.com/btt46/Tech-Wiki/tree/main/data/awk) sử dụng:
 
 - alice_in_wonderland.txt
 
@@ -51,7 +51,7 @@ Alice's Adventures in Wonderland
 
 Cá nhân tôi thường sử dụng cách thứ nhất và viết trong shell script. Ngoài ra có một số cách khác để chạy chương trình AWK, có thể tham khảo ở trang [AWK User's Guide](https://www.gnu.org/software/gawk/manual/gawk.html#Getting-Started)
 
-## Vấn đề về Quoting
+### Vấn đề về Quoting
 
 Dưới đây có 2 cách để chạy lệnh AWK trên command line:
 
