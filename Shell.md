@@ -1,4 +1,8 @@
-Nguồn tham khảo: [Shell Script Tutorial](https://www.shellscript.sh/)
+Nguồn tham khảo: 
+
+ - [Shell Script Tutorial](https://www.shellscript.sh/)
+
+ - [UNIX/LINUX - Shell](https://www.tutorialspoint.com/unix/unix-basic-operators.htm)
 
 [Source code](https://github.com/btt46/Tech-Wiki/tree/main/shell-script)
 
