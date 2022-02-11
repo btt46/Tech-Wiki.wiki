@@ -1,3 +1,5 @@
+Nguồn tham khảo: [tmux](https://github.com/tmux/tmux/wiki)
+
 Trong khoảng thời gian work from home, việc sử dụng ssh để kết nối từ xa trở nên thường xuyên hơn. Lúc này tôi gặp một vấn đề, việc training một model deep learning tốn khá nhiều thời gian, mà khi kết nối ssh không ổn định, việc train sẽ bị dừng lại. Điều này lấy rất nhiều thời gian của tôi. Vì lý do này, tôi phải dùng tmux để tạo một screen ở remote terminal. Việc này có thể giúp các process vẫn tiếp tục thực hiện ngay cả khi tôi ngắt kết nối ssh.
  
 # tmux là gì?
