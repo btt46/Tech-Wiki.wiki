@@ -330,3 +330,110 @@ $ awk 'FNR == 3' mail-list inventory-shipped
 Becky        555-7685     becky.algebrarum@gmail.com      A
 Mar  15  24  34 228
 ```
+
+## Regular Expressions
+
+### Dot
+
+Dot ```.``` sẽ matches với tất cả single character ngoại trừ 'end of line'.
+
+```
+$ echo -e "cat\nbat\nfun\nfin\nfan" | awk '/f.n/'
+fun
+fin
+fan
+```
+
+### Start of line
+
+Ở ví dụ dưới đây, tôi sẽ in tất cả các dòng bắt đầu bằng ```The```
+
+```
+$ echo -e "This\nThat\nThere\nTheir\nthese" | awk '/^The/'
+There
+Their
+```
+
+### End of line
+
+Ở ví dụ dưới đây, tôi sẽ in tất cả các dòng kết thúc bằng ```e```
+
+```
+$ echo -e "This\nThat\nThere\nTheir\nthese" | awk '/e$/'
+There
+these
+```
+
+### Match character set
+
+Ở ví dụ dưới đây chúng ta sẽ tìm tất cả dòng **match** với pattern character trong set ```[CT]``` + ```all``` (**Call** và **Tall**):
+
+```
+echo -e "Call\nTall\nBall\ncall\ntall" | awk '/[Ct]all/'
+Call
+tall
+```
+
+### Exclusive
+
+Ở ví dụ dưới đây chúng ta sẽ tìm tất cả dòng **không match** với pattern character trong set ```[CT]``` + ```all``` (```Call``` và ```Tall```):
+
+```
+$ echo -e "Call\nTall\nBall" | awk '/[^CT]all/'
+Ball
+```
+
+### Alteration
+
+Logic dưới đây chỉ đơn giản thêm login **or** vào pattern:
+
+```
+$ echo -e "Call\nTall\nBall\nSmall\nShall" | awk '/Call|Ball/'
+Call
+Ball
+```
+
+### Zero or One Occurrence
+
+Một character khi thêm ```?``` đằng sau sẽ biến character đó thành optional character:
+
+```
+$ echo -e "Colour\nColor" | awk '/Colour/'
+Colour
+$ echo -e "Colour\nColor" | awk '/Colou?r/'
+Colour
+Color
+```
+### Zero or More Occurrence
+
+Ở đây sẽ tìm tất cả các giá trị match với 0 hoặc nhiều character đứng trước ```*```:
+
+```
+$ echo -e "ca\ncat\ncatt" | awk '/cat*/'
+ca
+cat
+catt
+```
+
+### One or More Occurrence
+
+Ở đây sẽ tìm tất cả các giá trị match với 0 hoặc nhiều character đứng trước ```*```:
+
+```
+echo -e "ca\ncat\ncatt" | awk '/cat+/'
+cat
+catt
+```
+
+### Grouping
+
+Chúng ta dùng ```()``` để nhóm các pattern và ```|``` dùng cho alternate:
+
+```
+$ echo -e "Apple Juice\nApple Pie\nApple Tart\nApple Cake" | awk  '/Apple (Juice|Cake)/'
+Apple Juice
+Apple Cake
+```
+
+
+
