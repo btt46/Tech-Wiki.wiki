@@ -1,5 +1,13 @@
 Nguồn tham khảo: [AWK User's Guide](https://www.gnu.org/software/gawk/manual/gawk.html#Getting-Started)
 
+Data sử dụng:
+
+- alice_in_wonderland.txt
+
+- inventory-shipped
+
+- mail-list
+
 ## AWK Language
 
 AWK là một ngôn ngữ lập trình chuyên dùng để tìm kiếm dữ liệu text. Tuy đây là một ngôn ngữ cũ nhưng so với ngôn ngữ khác nó giúp người dùng tìm kiếm dữ liệu trên file text một cách dễ dàng hơn. Đặc biệt các câu lệnh của AWK có thể thực hiện ngay trên command line.
