@@ -177,14 +177,14 @@ Apr 21 70 74 514
 
 |Operator|Description|Example|
 |---|---|---|
-|+| addition | `expr $a + $b` |
-|-| subtraction | `expr $a - $b` |
-|*| multiplication | `expr $a \* $b` |
-|/| division | `expr $a / $b` |
-|%| modulus | `expr $a % $b` |
-|=| assignment | a=$b |
-|==| equality | [ $a == $b ] |
-|!=| not equality | [ $a != $b] |
+|+| addition | ``` `expr $a + $b` ```|
+|-| subtraction | ``` `expr $a - $b` ``` |
+|*| multiplication | ``` `expr $a \* $b` ```|
+|/| division | ``` `expr $a / $b` ``` |
+|%| modulus | ``` `expr $a % $b` ``` |
+|=| assignment | ``` a=$b ```|
+|==| equality | ``` [ $a == $b ] ``` |
+|!=| not equality | ``` [ $a != $b] ```|
 
 ## Relational Operators
 
@@ -194,42 +194,41 @@ For example, following operators will work to check a relation between 10 and 20
 
 |Operator|Description|Example|
 |---|---|---|
-|-eq| >= | [ $a -eq $b ] |
-|-ne| != | [ $a -ne $b] |
-|-gt| > | [ $a -gt $b ] |
-|-lt| < | [ $a -lt $b ] |
-|-ge| >= | [ $a -ge $b ] |
-|-le| <= | [ $a -le $b ] |
+|-eq| >= | ``` [ $a -eq $b ] ``` |
+|-ne| != | ``` [ $a -ne $b] ```|
+|-gt| > | ``` [ $a -gt $b ] ``` |
+|-lt| < | ``` [ $a -lt $b ] ``` |
+|-ge| >= | ``` [ $a -ge $b ] ``` |
+|-le| <= | ``` [ $a -le $b ] ``` |
 
 ## Boolean Operators
 
 |Operator|Description|Example|
 |---|---|---|
-|!| logical negation| [ ! false ] |
-|-o| OR | [ $a -lt 20 -o $b -gt 100 ]  |
-|-s| AND | [ $a -lt 20 -a $b -gt 100 ] |
+|!| logical negation| ``` [ ! false ] ``` |
+|-o| OR | ``` [ $a -lt 20 -o $b -gt 100 ] ``` |
+|-s| AND | ``` [ $a -lt 20 -a $b -gt 100 ] ``` |
 
 ## String Operators
 
 |Operator|Description|Example|
 |---|---|---|
-|=| == | [ $str_a = $str_b ] |
-|!=| != | [ $str_a != $str_b ]  |
-|-z| len(str_a) == 0 | [ -z $a ] |
-|-n| len(str_a) != 0 | [ -n $a ] |
-|str| str_a != "" | [ $a ] |
+|=| == | ``` [ $str_a = $str_b ] ``` |
+|!=| != | ``` [ $str_a != $str_b ] ```  |
+|-z| len(str_a) == 0 | ``` [ -z $a ] ``` |
+|-n| len(str_a) != 0 | ``` [ -n $a ] ``` |
+|str| str_a != "" | ``` [ $a ] ``` |
 
 ## File Test Operators 
 
 |Operator|Description|Example|
 |---|---|---|
-|-b| check if file is a block special file | [ -b $file ] |
-|-c| check if file is a character special file | [ -c $file ]  |
-|-d| check if file is a directory | [ -d $file ] |
-|-f| check if file is an ordinary file | [ -f $file ] |
-|-s| Checks if file has size greater than 0 | [ -s $file ] |
-|-e| Checks if file exists | [ -e $file ] |
-
+|-b| check if file is a block special file | ``` [ -b $file ] ``` |
+|-c| check if file is a character special file | ``` [ -c $file ] ```  |
+|-d| check if file is a directory | ``` [ -d $file ] ``` |
+|-f| check if file is an ordinary file | ``` [ -f $file ] ``` |
+|-s| Checks if file has size greater than 0 | ``` [ -s $file ] ``` |
+|-e| Checks if file exists | ``` [ -e $file ] ``` |
 
 # Functions
 
