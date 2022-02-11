@@ -90,7 +90,7 @@ Việc sử dụng dấu single-quote và double-quote trong AWK khá dễ nhầ
 
 # Basics
 
-Phần này sẽ trình bày một số câu lệnh cơ bản của AWK, đi kèm cùng các ví dụ. Tôi sẽ sử dụng 3 file(alice_in_wonderland.txt, inventory-shipped, mail-list) từ data trong các ví dụ.
+Phần này sẽ trình bày một số câu lệnh cơ bản của AWK, đi kèm cùng các ví dụ. Tôi sẽ sử dụng 3 file (alice_in_wonderland.txt, inventory-shipped, mail-list) từ data trong các ví dụ.
 
 ## Printing Lines and Columns
 
