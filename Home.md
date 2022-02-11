@@ -7,7 +7,3 @@
 - _**Experiment**_: Tài liệu về các thư viện, công cụ khi làm research 
 
 - _**Development**_: Tài liệu cho các dự án phát triển phần mềm
-
-
-
- 
