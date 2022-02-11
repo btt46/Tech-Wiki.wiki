@@ -9,6 +9,5 @@
 - _**Development**_: Tài liệu cho các dự án phát triển phần mềm
 
 
-Ở Pages, nội dung các tài liệu sẽ được viết chi tiết và mang tính lý thuyết nhiều hơn.
 
  
