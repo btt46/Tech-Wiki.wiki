@@ -11,7 +11,7 @@
 
 ## Experiment
 
-[tmux]()
+[tmux](https://github.com/btt46/Tech-Wiki/wiki/tmux)
 
 [shell script]()
 
