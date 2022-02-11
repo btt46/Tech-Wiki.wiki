@@ -8,7 +8,8 @@ Nguồn tham khảo: [AWK User's Guide](https://www.gnu.org/software/gawk/manual
 
 - mail-list
 
-AWK Language
+# AWK Language
+
 AWK là một ngôn ngữ lập trình chuyên dùng để tìm kiếm dữ liệu text. Tuy đây là một ngôn ngữ cũ nhưng so với ngôn ngữ khác nó giúp người dùng tìm kiếm dữ liệu trên file text một cách dễ dàng hơn. Đặc biệt các câu lệnh của AWK có thể thực hiện ngay trên command line.
 
 Về cấu trúc, một câu lệnh của AWK được sẽ gồm có 2 thành phần là pattern và action, các câu lệnh sẽ được viết trên từng dòng như dưới đây:
@@ -19,7 +20,7 @@ pattern { action }
 ...
 ```
 
-### Run AWK's file
+## Run AWK's file
 
 Một chương trình AWK có thể được chạy bằng nhiều cách khác nhau. Với những chương trình có ít câu lệnh thì thường được chạy ngay trên command line cùng các câu lệnh khác. Khi chạy trên command line, chúng ta sẽ sử dụng cấu trúc như dưới đây, trong đó chương trình (program) được viết giữa 2 dấu quote :
 
@@ -51,7 +52,7 @@ Alice's Adventures in Wonderland
 
 Cá nhân tôi thường sử dụng cách thứ nhất và viết trong shell script. Ngoài ra có một số cách khác để chạy chương trình AWK, có thể tham khảo ở trang AWK User's Guide
 
-### Vấn đề về Quoting
+## Vấn đề về Quoting
 Dưới đây có 2 cách để chạy lệnh AWK trên command line:
 
 ```
