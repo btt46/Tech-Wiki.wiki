@@ -58,7 +58,11 @@ $ tmux ls
 session_name_1: 1 windows (created Fri Feb 11 16:18:13 2022) (attached)
 ```
 
-Có thể thấy, 2 session đã được tạo, tên session đầu tiên là ```0```, và tên session tiếp theo được tạo là ```session_name_1```
+Có thể thấy, 2 session đã được tạo, tên session đầu tiên là ```0```, và tên session tiếp theo được tạo là ```session_name_1```. Các session này sẽ được tự động attach. Để detach session, chúng ta dùng câu lệnh sau:
+
+```
+$ tmux detach
+```
 
 ## Splitting the window:
 
