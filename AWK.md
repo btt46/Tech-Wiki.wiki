@@ -199,4 +199,62 @@ as he could go.
 the name again!'
 ```
 
+## AWK Standard Options
+
+### -v option
+
+Option này cho phép lưu giá trị vào trong biến khi viết trên command line.
+
+Ví dụ:
+
+```
+$ awk -v name=Jerry 'BEGIN{printf "Name = %s\n", name}'
+Name = Jerry
+```
+
+### -f option
+
+Option này được sử dụng khi chạy file awk.
+
+```
+$ awk -f example.awk alice_in_wonderland.txt | head -1
+Alice's Adventures in Wonderland
+```
+
+## Built-in Variables
+
+AWK cung cấp một số built-in variables, chúng đóng vài trò quan trọng khi chúng ta viết script.
+
+### ARGC
+
+ARGC sẽ giúp chúng ta biết số lượng các argument được nhập vào qua command line:
+
+```
+awk 'BEGIN {print "Arguments = ", ARGC}' 1 2 3
+Arguments =  4
+```
+
+Chúng ta nhập 3 số 1 2 3 nhưng số lượng arguments ở đây lại là 4, do nó tính thêm ```awk```
+
+### ARGV
+
+ARGV sẽ lưu toàn bộ arguments từ command line.
+Ví dụ:
+
+```
+$ awk 'BEGIN {
+ for (i = 0; i < ARGC; i++){
+   printf "ARGV[%d] = %s \n", i, ARGV[i]
+ }
+}' 1 2 3
+ARGV[0] = awk 
+ARGV[1] = 1 
+ARGV[2] = 2 
+ARGV[3] = 3 
+
+```
+
+
+
+
 
