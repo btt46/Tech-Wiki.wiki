@@ -188,7 +188,7 @@ $cat alice_in_wonderland.txt | awk 'length($0) > 74'
   `Why,' said the Gryphon, `you first form into a line along the sea-shore--'
 ```
 Trong NLP, đôi khi chúng ta cần loại bỏ dữ liệu quá ngắn hoặc quá dài, việc sử dụng câu lệnh như trên giúp chúng ta lọc dữ liệu một cách dễ dàng.
-Ví dụ:
+Ví dụ tôi muốn lấy những dòng có nhiều hơn 10 ký tự nhưng ít hơn 20 ký tự.
 
 ```
 $ cat alice_in_wonderland.txt | awk 'length($0) > 10 && length($0) < 20' | head -5
