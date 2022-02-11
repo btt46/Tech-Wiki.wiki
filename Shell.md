@@ -295,13 +295,10 @@ factorial.sh
 ```shell
 factorial(){
     inputValue=$1
-    if [ $inputValue -gt 1 ]; then
-        # i=$(($inputValue - 1))
-        # prev=$((factorial $i))
-        # res=$(($inputValue \* $prev))
-        i=`expr $1 - 1`
-        j=`factorial $i`
-        res=`expr $1 \* $j`
+    if [ "$inputValue" -gt "1" ]; then
+        i=`expr $inputValue - 1`
+        prev=`factorial $i`
+        res=`expr $1 \* $prev`
         echo $res
     else
         echo 1
@@ -309,7 +306,6 @@ factorial(){
 }
 
 read -p "Enter a number: " x
-
 factorial $x
 ```
 
