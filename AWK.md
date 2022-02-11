@@ -279,7 +279,7 @@ Blankman - SomeTown
  Anne" - "9th
 ```
 
-, sử dụng **-F**,
+, sử dụng **-F** trên command line,
 
 ```
 $ cat addresses.csv | awk -F"," '{print $2 " - " $4}'
@@ -291,4 +291,42 @@ Blankman - SomeTown
  Anne" - "9th
 ```
 
+### NF
 
+NF chỉ số lượng field trong record hiện tại. Ví dụ dưới đây, tôi sẽ tìm record nào có nhiều hơn 3 field.
+
+```
+$ echo -e "One Two\nOne Two Three\nOne Two Three Four" | awk 'NF > 3'
+One Two Three Four
+```
+
+### NR
+
+NR chỉ số current record. Ví dụ, chúng ta sẽ in record cho đến khi số current record nhỏ hơn bằng 3:
+
+```
+$ cat mail-list | awk 'NR <= 3'
+Amelia       555-5553     amelia.zodiacusque@gmail.com    F
+Anthony      555-3412     anthony.asserturo@hotmail.com   A
+Becky        555-7685     becky.algebrarum@gmail.com      A
+```
+
+Tiếp theo chúng ta sẽ in record có số current record bằng 3:
+
+```
+$ cat mail-list | awk 'NR == 3'
+Becky        555-7685     becky.algebrarum@gmail.com      A
+```
+
+### FNR:
+
+FNR tương tự với NR, nhưng sẽ chỉ cho number record với file hiện tại. Ví dụ:
+
+```
+$ awk 'NR == 3' mail-list inventory-shipped 
+Becky        555-7685     becky.algebrarum@gmail.com      A
+$
+$ awk 'FNR == 3' mail-list inventory-shipped 
+Becky        555-7685     becky.algebrarum@gmail.com      A
+Mar  15  24  34 228
+```
