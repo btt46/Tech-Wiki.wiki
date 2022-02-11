@@ -21,7 +21,7 @@ pattern { action }
 
 ### Run AWK's file
 
-Một chương trình AWK có thể được chạy bằng nhiều cách khác nhau. Với những chương trình có ít câu lệnh thì thường được chạy ngay trên command line cùng các câu lệnh khác. Khi chạy trên command line, chúng ta sẽ sử dụng cấu trúc như dưới đây, trong đó chương trình (program) được viết trong dấu '' :
+Một chương trình AWK có thể được chạy bằng nhiều cách khác nhau. Với những chương trình có ít câu lệnh thì thường được chạy ngay trên command line cùng các câu lệnh khác. Khi chạy trên command line, chúng ta sẽ sử dụng cấu trúc như dưới đây, trong đó chương trình (program) được viết giữa 2 dấu quote :
 
 ```
 awk 'program' input_file_1 input_file_2 ...
