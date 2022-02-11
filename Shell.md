@@ -177,11 +177,11 @@ Apr 21 70 74 514
 
 |Operator|Description|Example|
 |---|---|---|
-|+| addition | $(($a + $b)) |
-|-| subtraction | $(($a - $b)) |
-|*| multiplication | $(($a \* $b)) |
-|/| division | $(($a / $b)) |
-|%| modulus | $(($a % $b)) |
+|+| addition | `expr $a + $b` |
+|-| subtraction | `expr $a - $b` |
+|*| multiplication | `expr $a \* $b` |
+|/| division | `expr $a / $b` |
+|%| modulus | `expr $a % $b` |
 |=| assignment | a=$b |
 |==| equality | [ $a == $b ] |
 |!=| not equality | [ $a != $b] |
@@ -286,3 +286,38 @@ $ bash func.sh
 ```
 
 Từ kết quả naỳ, chúng ta hiểu được kết quả tính toán trong ```add_num``` đã được lưu vào  ```res```.
+
+## Recursion
+
+Tôi sẽ lấy hàm factorial function làm ví dụ cho recursion:
+
+factorial.sh
+```shell
+factorial(){
+    inputValue=$1
+    if [ $inputValue -gt 1 ]; then
+        # i=$(($inputValue - 1))
+        # prev=$((factorial $i))
+        # res=$(($inputValue \* $prev))
+        i=`expr $1 - 1`
+        j=`factorial $i`
+        res=`expr $1 \* $j`
+        echo $res
+    else
+        echo 1
+    fi
+}
+
+read -p "Enter a number: " x
+
+factorial $x
+```
+
+kết quả:
+
+```
+$ bash factorial.sh 
+Enter a number: 10
+3628800
+```
+
