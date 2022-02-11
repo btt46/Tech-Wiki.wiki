@@ -1,6 +1,6 @@
-Nguồn tham khảo: AWK User's Guide
+Nguồn tham khảo: [AWK User's Guide](https://www.gnu.org/software/gawk/manual/gawk.html#Getting-Started)
 
-Data sử dụng:
+[Data](https://github.com/btt46/Tech-Wiki/tree/main/data/awk) sử dụng:
 
 - alice_in_wonderland.txt
 
